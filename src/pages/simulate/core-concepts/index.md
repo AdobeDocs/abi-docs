@@ -126,3 +126,5 @@ Report results with their confidence. If the creatives perform within the margin
 ## Authentication
 
 Every MCP request requires a Bearer token. MCP clients obtain one through an interactive OAuth sign-in; see [Using MCP](../using-mcp/index.md). The tenant is resolved server-side from the caller's Adobe organization, so no tool takes a tenant id.
+
+The [REST API](../api/rest/index.md) instead takes the tenant id in the request path and expects an Adobe IMS access token sent as `Authorization: Bearer <token>`.

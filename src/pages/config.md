@@ -8,6 +8,7 @@
     - API Reference
         - [Validate REST API](/validate/api/rest/index.md)
         - [Validate MCP Tools](/validate/api/mcp/index.md)
+        - [Simulate REST API](/simulate/api/rest/index.md)
         - [Simulate MCP Tools](/simulate/api/mcp/index.md)
     - [Support](/support/index.md)
 
