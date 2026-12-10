@@ -180,7 +180,8 @@ The [MCP Tools Reference](../api/mcp/index.md) is a machine-readable OpenAPI
 3.1 description of the 8 Simulate tools' request/response schemas — useful
 for validating your own integration's shapes against the real contract. Its
 per-tool `POST /tools/<name>` paths are a documentation convention only, not
-callable routes — live traffic goes over MCP JSON-RPC at `/mcp`, not REST.
+callable routes — live traffic goes over MCP JSON-RPC at `/mcp`. To call
+Simulate over HTTP instead, see the [REST API Reference](../api/rest/index.md).
 
 Note: `get_simulation_status` and `upload_asset_bytes` are intentionally
 absent from the OpenAPI — they are internal tools called by the MCP-Apps

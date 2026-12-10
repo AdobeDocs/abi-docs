@@ -70,6 +70,12 @@ Full OpenAPI reference for the Validation endpoints.
 
 <DiscoverBlock slots="link, text"/>
 
+[Simulate REST API](simulate/api/rest/index.md)
+
+Full OpenAPI reference for the Simulate endpoints.
+
+<DiscoverBlock slots="link, text"/>
+
 [Simulate MCP Tools](simulate/api/mcp/index.md)
 
 Request and response schemas for the Simulate MCP tools.

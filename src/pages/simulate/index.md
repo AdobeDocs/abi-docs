@@ -23,4 +23,5 @@ Simulate tests how creative assets will land with an audience before they go liv
 
 | Guide | Description |
 |-------|-------------|
+| [REST API Reference](api/rest/index.md) | Full OpenAPI reference for the Simulate REST endpoints. |
 | [MCP Tools Reference](api/mcp/index.md) | Request and response schemas for the Simulate MCP tools. |
