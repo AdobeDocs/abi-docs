@@ -1,35 +1,38 @@
 {
-  "total": 16,
+  "total": 17,
   "offset": 0,
-  "limit": 16,
+  "limit": 17,
   "data": [
     {
       "page": "/",
       "avatars": [
+        "https://avatars.githubusercontent.com/u/2003030?v=4",
         "https://avatars.githubusercontent.com/u/16955521?v=4",
         "https://avatars.githubusercontent.com/u/6939065?v=4",
         "https://avatars.githubusercontent.com/u/195011431?v=4",
         "https://avatars.githubusercontent.com/u/41382203?v=4"
       ],
-      "lastUpdated": "10/6/2026"
+      "lastUpdated": "12/10/2026"
     },
     {
       "page": "/config",
       "avatars": [
+        "https://avatars.githubusercontent.com/u/2003030?v=4",
         "https://avatars.githubusercontent.com/u/16955521?v=4",
         "https://avatars.githubusercontent.com/u/15341452?v=4",
         "https://avatars.githubusercontent.com/u/6939065?v=4",
         "https://avatars.githubusercontent.com/u/195011431?v=4",
         "https://avatars.githubusercontent.com/u/41382203?v=4"
       ],
-      "lastUpdated": "10/6/2026"
+      "lastUpdated": "12/10/2026"
     },
     {
       "page": "/simulate/",
       "avatars": [
+        "https://avatars.githubusercontent.com/u/2003030?v=4",
         "https://avatars.githubusercontent.com/u/16955521?v=4"
       ],
-      "lastUpdated": "10/6/2026"
+      "lastUpdated": "12/10/2026"
     },
     {
       "page": "/simulate/api/mcp/",
@@ -39,18 +42,27 @@
       "lastUpdated": "10/6/2026"
     },
     {
+      "page": "/simulate/api/rest/",
+      "avatars": [
+        "https://avatars.githubusercontent.com/u/2003030?v=4"
+      ],
+      "lastUpdated": "12/10/2026"
+    },
+    {
       "page": "/simulate/core-concepts/",
       "avatars": [
+        "https://avatars.githubusercontent.com/u/2003030?v=4",
         "https://avatars.githubusercontent.com/u/16955521?v=4"
       ],
-      "lastUpdated": "10/6/2026"
+      "lastUpdated": "12/10/2026"
     },
     {
       "page": "/simulate/using-mcp/",
       "avatars": [
+        "https://avatars.githubusercontent.com/u/2003030?v=4",
         "https://avatars.githubusercontent.com/u/16955521?v=4"
       ],
-      "lastUpdated": "10/6/2026"
+      "lastUpdated": "12/10/2026"
     },
     {
       "page": "/support/",
